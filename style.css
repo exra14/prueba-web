@@ -1,0 +1,87 @@
+body 
+{padding: 20px;
+}
+
+p {
+  color: black;
+}
+
+p.resaltado {
+  color: red;
+}
+
+p.fondo {
+  background-color: #fff7cc;
+  padding: 10px;
+}
+
+#lista li,
+#lista {
+  color: blue;
+}
+
+strong {
+  color: green;
+}
+
+/* Form layout helpers to avoid overlapping controls */
+.form-section {
+  margin-bottom: 1rem;
+  padding: 0.25rem 0;
+}
+
+.form-section label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+select {
+  display: block;
+  margin-top: 0.25rem;
+  max-width: 100%;
+}
+
+/* Grid row to align label + control */
+.form-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 0.5rem 1rem;
+  align-items: center;
+}
+
+/* Responsive: stack label above control on narrow screens */
+@media (max-width: 480px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .form-row label {
+    margin-bottom: 0.25rem;
+  }
+}
+
+  /* Specific spacing for contact section */
+  .form-section.contact-section {
+    margin-top: 2rem; /* increase space above this section */
+  }
+
+/* Checkbox group styling */
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.checkbox-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 1.05em;
+  height: 1.05em;
+}
+.form-section 
+{
+  margin-bottom: 50px; /* Esto empuja el siguiente elemento hacia abajo */
+}
